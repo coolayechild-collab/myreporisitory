@@ -1,1 +1,2 @@
-# myreporisitory
+# myrepository
+my repository in collage
